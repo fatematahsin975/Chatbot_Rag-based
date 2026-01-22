@@ -1,0 +1,16 @@
+Hospital Admission Protocol
+
+1. Admission requests must be authorized by the attending physician or on-call provider.
+2. The admitting nurse verifies patient identity using two identifiers and confirms insurance or financial clearance.
+3. A triage assessment is completed within 30 minutes of arrival, including vital signs and presenting complaint.
+4. Infection prevention screening is required at admission for communicable diseases.
+5. Patient consent forms and privacy notices must be completed before transfer to the inpatient unit.
+6. The admitting unit coordinates bed assignment and communicates any isolation requirements.
+
+Medical Leave Requests
+
+1. Employees submit leave requests to their department manager at least 7 days in advance unless emergent.
+2. Requests must include the expected leave dates and a supporting medical note if leave exceeds 3 consecutive shifts.
+3. HR reviews leave eligibility and confirms approval or denial within 5 business days.
+4. Approved leave is documented in the HR system and communicated to staffing coordinators.
+5. Return-to-work clearance is required when leave involves infectious disease exposure.

@@ -1,0 +1,7 @@
+Clinical Documentation Policy
+
+1. Clinicians document patient care in the electronic health record within 24 hours of the encounter.
+2. Orders must include date, time, and authentication by the ordering provider.
+3. Amendments to records must include the reason for change and original entry remains visible.
+4. Access to records is restricted to authorized staff with role-based permissions.
+5. Patients may request copies of their records through the medical records department.

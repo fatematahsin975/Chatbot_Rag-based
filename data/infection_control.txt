@@ -1,0 +1,8 @@
+Infection Control Procedures for Contagious Diseases
+
+1. Patients with suspected contagious diseases are placed in appropriate isolation (droplet, contact, or airborne) based on symptoms and diagnosis.
+2. Staff must use required personal protective equipment (PPE) when entering isolation rooms.
+3. Hand hygiene is required before and after all patient contact.
+4. Environmental services disinfect high-touch surfaces at least twice daily for isolation rooms.
+5. Visitors are limited and must follow posted PPE and hygiene requirements.
+6. Reportable diseases are communicated to public health authorities per regulatory timelines.
